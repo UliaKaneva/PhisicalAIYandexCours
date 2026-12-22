@@ -1,0 +1,6 @@
+experiment,box_target,robot_target_qpos,num_envs,max_iters,train_seed,eval_seed,final_mean_reward,elapsed_seconds,eval_mean_reward,grasps,successes,eval_episodes
+baseline_1024,8.0,,1024,1001,1,42,693.21,1483,700.31,0,0,10
+box_target_4,4.0,,1024,1001,1,42,742.92,1490,1091.82,10,2,10
+num_envs_2048,8.0,,2048,1001,1,42,1362.94,2277,1490.60,10,10,10
+box_target_strong,40.0,,1024,1001,1,42,1056.53,1458,687.53,0,0,10
+qpos_strong,8.0,30,1024,1001,1,42,4533.80,1304,106.86,0,0,10
